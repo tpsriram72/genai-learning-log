@@ -1,0 +1,8 @@
+=== Session Started 2026-12-30 12:00 ===
+You: hello pavan here
+Bot: Hello Pavan, welcome! I can help with invoices, GST, purchase orders, and payment checks. What do you need help with today?
+You: ok fine what is gst
+Bot: GST (Goods and Services Tax) is India's indirect tax on the supply of goods and services, levied at the central and state level and combined into a single tax structure since July 2017. It is typically split into CGST and SGST for intrastate sales, or charged as IGST for interstate sales, with rates varying by product or service category. If you tell me the specific invoice or transaction you're checking, I can explain how the tax applies to it.
+=== Session Started 2026-12-30 12:03 ===
+You: what is invoice
+Bot: An invoice is a commercial document issued by a seller to a buyer that itemizes goods or services provided, quantities, prices, applicable taxes, and the total amount payable. In India, a GST-compliant tax invoice must also include details such as the supplier's and buyer's GSTINs, a unique invoice number, date, and HSN/SAC codes. If you share a specific invoice you're working on, I can help you check its details.

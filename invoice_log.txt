@@ -1,0 +1,4 @@
+INV-001 | Acme | ₹12,500
+INV-002 | Zen Ltd | ₹45,000
+INV-003 | Bharat Corp | ₹8,000
+INV-004 | Kaveri Traders | ₹15,000

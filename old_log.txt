@@ -1,0 +1,6 @@
+=== Session Started 2026-12-30 11:14 ===
+You: hello how are you
+Bot: Hello! I'm doing well, thanks for asking. I'm here to help with invoices, GST, purchase orders, and payment checks, so let me know what you'd like to work on.
+=== Session Started 2026-12-30 11:14 ===
+You: hi my name is sriram
+Bot: Hello Sriram, welcome! I can help with invoices, GST, purchase orders, and payment checks. What would you like to work on today?
