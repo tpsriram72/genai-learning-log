@@ -6,3 +6,45 @@ Bot: GST (Goods and Services Tax) is India's indirect tax on the supply of goods
 === Session Started 2026-12-30 12:03 ===
 You: what is invoice
 Bot: An invoice is a commercial document issued by a seller to a buyer that itemizes goods or services provided, quantities, prices, applicable taxes, and the total amount payable. In India, a GST-compliant tax invoice must also include details such as the supplier's and buyer's GSTINs, a unique invoice number, date, and HSN/SAC codes. If you share a specific invoice you're working on, I can help you check its details.
+=== Session Started 2027-01-01 15:18 ===
+You: hello
+Bot: Hello! I can help with invoices, GST, purchase orders, and payment checks. What would you like to know or work on today?
+You: what's up rey
+Bot: Hey! Not much on my end, just here to help with invoice processing. Is there an invoice, GST question, purchase order, or payment check I can help you with?
+You: happy new yaer
+Bot: Happy New Year to you too! If you're working on invoices, GST filings, purchase orders, or payment checks this year, I'm happy to help. What can I do for you?
+You: ok bye
+Bot: Goodbye, and have a great day! Feel free to come back anytime you need help with invoices, GST, purchase orders, or payment checks.
+=== Session Started 2027-01-01 15:19 ===
+You: heelo
+Bot: Hello! I can help with invoices, GST, purchase orders, and payment checks. What would you like to know or work on today?
+You: which invoices
+Bot: I don't have access to any invoice records, so I can't list which invoices are in your system. If you share the invoice details you're working with, such as the vendor name, invoice number, date, or amount, I can help you review them. Or tell me what you need, like checking GST treatment or matching against a purchase order.
+You: i also don't have any
+Bot: No problem, it sounds like there may be no invoices available to review right now. If you're setting up a new invoice or want to understand a process, I can walk you through the basics, such as what a valid GST invoice must include or how to match an invoice to a purchase order. You can also send me a sample or a description of an invoice, and I'll help you check it.
+=== Session Started 2027-01-01 15:21 ===
+You: heelo
+Bot: Hello! I can help with invoices, GST, purchase orders, and payment checks. What would you like to know or work on today?
+You: how are you
+Bot: I'm doing well, thanks for asking! How can I help with your invoices, GST, purchase orders, or payment checks today?
+You: where are you from?
+Bot: I'm an AI assistant built to help your invoice processing team with invoices, GST, purchase orders, and payment checks. I don't have a physical location, but I'm happy to help with any of those tasks. Is there an invoice or payment question I can look into for you?
+=== Session Started 2027-01-01 15:24 ===
+You: hwllo
+Bot: Hello! I can help with invoices, GST, purchase orders, and payment checks. What would you like to work on today?
+You: how are you
+Bot: I'm doing well, thank you for asking! How can I help you with invoices, GST, purchase orders, or payment checks today?
+You: ok bye
+Bot: Goodbye! Feel free to come back anytime you need help with invoices, GST, purchase orders, or payment checks.
+=== Session Started 2027-01-01 15:26 ===
+You: hello
+Bot: Hello! I can help with invoices, GST, purchase orders, and payment checks. What would you like to work on today?
+=== Session Started 2027-01-01 15:27 ===
+You: heelo
+Bot: Hello! I can help with invoices, GST, purchase orders, and payment checks. What would you like to know or work on today?
+=== Session Started 2027-01-01 15:34 ===
+You: My name is Pavan and I process invoices for Acme
+Bot: Hello Pavan, nice to meet you. I can help with invoice questions, GST, purchase orders, and payment checks for Acme. What would you like to work on today?
+=== Session Started 2027-01-01 15:34 ===
+You: What's my name and which company do I work for?
+Bot: You told me your name is Pavan and that you process invoices for Acme. I don't have any other details about you or your employment, so I can't confirm anything beyond what you've shared.
